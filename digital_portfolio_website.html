@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mohammad Ahmad — Digital Portfolio</title>
+  <meta name="description" content="Portfolio of Mohammad Ahmad — B.Tech Computer Science & Engineering. Projects, resume, skills, and contact.">
+  <style>
+    :root{--bg:#2b0016;--card:#3a001f;--accent:#ffb6c1;--muted:#f4c6d7;--glass: rgba(255,192,203,0.10)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:linear-gradient(180deg,#3a001f,#2b0016);color:#fff;line-height:1.5}
+    header{padding:30px 20px;display:flex;align-items:center;gap:20px;justify-content:space-between}
+    .brand{display:flex;gap:16px;align-items:center}
+    .avatar{width:100px;height:100px;border-radius:999px;overflow:hidden;border:4px solid rgba(255,182,193,0.18);display:flex;align-items:center;justify-content:center;background:var(--card)}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    .container{max-width:1100px;margin:20px auto;padding:20px}
+    .cover{background:linear-gradient(180deg,rgba(255,182,193,0.03),rgba(58,0,31,0.05));padding:28px;border-radius:14px;display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:start}
+    .title{font-size:34px;margin:0 0 6px;color:#ffdfe6}
+    .subtitle{color:var(--muted);margin:0 0 12px}
+    .tagline{display:inline-block;padding:8px 12px;background:var(--glass);border-radius:999px;color:var(--accent);font-weight:700}
+    .toc{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px}
+    .section{margin-top:20px;background:transparent;padding:18px;border-radius:12px}
+    h2{margin-top:0;color:#fff}
+    .resume-grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    .skill-badge{display:inline-block;padding:6px 10px;margin:6px;border-radius:999px;background:rgba(255,255,255,0.03);font-weight:600;color:var(--muted)}
+    .projects{display:flex;flex-direction:column;gap:12px}
+    .project{padding:14px;border-radius:10px;background:rgba(255,255,255,0.02);display:flex;gap:14px}
+    .proj-meta{flex:1}
+    .code-snippet{background:#1b0b12;padding:12px;border-radius:8px;font-family:monospace;color:#ffdfe6;overflow:auto}
+    .skills-list{display:flex;flex-wrap:wrap}
+    footer{padding:20px;text-align:center;color:var(--muted)}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#2b0016;text-decoration:none;font-weight:700}
+    table{width:100%;border-collapse:collapse}
+    td,th{padding:8px;border-bottom:1px solid rgba(255,255,255,0.03)}
+    a.link{color:#ffdfe6}
+    @media(max-width:900px){.cover{grid-template-columns:1fr}.resume-grid{grid-template-columns:1fr}.avatar{width:80px;height:80px}}
+  </style>
+</head>
+<body>
+  <header class="container">
+    <div class="brand">
+      <div class="avatar" aria-hidden><img src="https://drive.google.com/uc?export=view&id=1N4rhQOSkRe2w3FP3ZDJgc38jfWOwZHT6" alt="Mohammad Ahmad"></div>
+      <div>
+        <div style="font-weight:800;font-size:18px">Mohammad Ahmad</div>
+        <div style="color:var(--muted);font-size:13px">B.Tech — Computer Science & Engineering</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#resume">Resume</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="cover">
+      <div>
+        <h1 class="title">Mohammad Ahmad</h1>
+        <p class="subtitle">Multidisciplinary creator combining Computer Science, Music, and Design</p>
+        <span class="tagline">Learning through curiosity, creativity, and continuous improvement</span>
+
+        <div style="margin-top:16px">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#resume" class="btn" style="margin-left:12px;background:transparent;color:var(--accent);border:1px solid rgba(255,182,193,0.12)">Download CV</a>
+        </div>
+
+        <div class="section" id="about" style="margin-top:18px">
+          <h2>Introduction & Learning Philosophy</h2>
+          <p>My academic journey has been shaped by curiosity, passion, and a constant desire to learn and create. I believe education is about building problem-solving skills, embracing interdisciplinary thinking, and using knowledge to make meaningful contributions. I strive to combine technical rigor with artistic expression to build projects that are both useful and beautiful.</p>
+          <p><strong>Core values:</strong> Curiosity • Collaboration • Integrity • Iterative practice</p>
+        </div>
+
+        <div class="section toc" style="margin-top:14px">
+          <h3 style="margin:0 0 8px">Table of Contents</h3>
+          <ol style="margin:0;padding-left:18px;color:var(--muted)">
+            <li><a class="link" href="#resume">Resume / CV</a></li>
+            <li><a class="link" href="#projects">Interdisciplinary Projects & Research</a></li>
+            <li><a class="link" href="#skills">Advanced Skills</a></li>
+            <li><a class="link" href="#leadership">Leadership & Collaboration</a></li>
+            <li><a class="link" href="#ethics">Global Awareness & Ethics</a></li>
+            <li><a class="link" href="#future">Future Aspirations</a></li>
+            <li><a class="link" href="#conclusion">Conclusion & SWOT</a></li>
+            <li><a class="link" href="#testimonials">Testimonials</a></li>
+          </ol>
+        </div>
+
+      </div>
+
+      <aside style="padding:18px;background:rgba(255,255,255,0.02);border-radius:12px">
+        <div style="text-align:center;margin-bottom:12px;color:var(--muted)">Profile Photo</div>
+
+        <div style="margin-top:12px">
+          <strong>Contact</strong>
+          <p style="margin:6px 0;color:var(--muted)">Email: <a class="link" href="mailto:23bcp005@sot.pdpu.ac.in">23bcp005@sot.pdpu.ac.in</a><br>Phone: +91 9054530482<br>Location: Ahmedabad, Gujarat, India</p>
+        </div>
+
+        <div style="margin-top:12px">
+          <strong>Quick Skills</strong>
+          <div class="skills-list" style="margin-top:8px">
+            <span class="skill-badge">C</span>
+            <span class="skill-badge">C++</span>
+            <span class="skill-badge">Java</span>
+            <span class="skill-badge">Audio Production</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="resume">
+      <h2>Resume / CV</h2>
+      <div class="resume-grid">
+        <div>
+          <h3>Education</h3>
+          <p>B.Tech in Computer Science & Engineering — Pandit Deendayal Energy University (PDEU). Expected graduation: 2027</p>
+
+          <h3 style="margin-top:14px">Work Experience</h3>
+          <p><strong>Intern — [Tech Internship]</strong> <small style="color:var(--muted)">June 2024 - Aug 2024</small><br>Worked on backend modules and data processing.</p>
+
+          <h3 style="margin-top:14px">Certifications</h3>
+          <ul style="color:var(--muted);margin:6px 0;padding-left:18px">
+            <li>Introduction to Machine Learning — Coursera</li>
+            <li>Music Production Fundamentals — Udemy</li>
+          </ul>
+
+          <h3 style="margin-top:14px">Awards & Honors</h3>
+          <p style="color:var(--muted)">Top Performer — Coding Club 2024</p>
+
+        </div>
+
+        <div style="background:rgba(255,255,255,0.02);padding:14px;border-radius:10px">
+          <h4 style="margin-top:0">Technical Skills</h4>
+          <div class="skill-badge">C</div>
+          <div class="skill-badge">C++</div>
+          <div class="skill-badge">Java</div>
+          <div class="skill-badge">HTML/CSS</div>
+
+          <h4 style="margin-top:12px">Soft Skills</h4>
+          <p style="color:var(--muted);margin:6px 0">Communication • Leadership • Teamwork • Time management</p>
+
+          <h4 style="margin-top:12px">Hobbies</h4>
+          <p style="color:var(--muted);margin:6px 0">Guitar • Singing • Music Production</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Interdisciplinary Projects & Research</h2>
+      <div class="projects">
+
+        <article class="project">
+          <div style="width:160px;height:110px;border-radius:8px;background:linear-gradient(180deg,rgba(255,182,193,0.06),rgba(58,0,31,0.06));display:flex;align-items:center;justify-content:center;font-weight:700">Project 1</div>
+          <div class="proj-meta">
+            <h3>Interactive Art Generator</h3>
+            <p><strong>Objective:</strong> Visualize live audio as generative graphics.</p>
+            <p><strong>Methodology:</strong> C++ with OpenGL, audio FFT, real-time buffering.</p>
+            <p><strong>Outcome:</strong> Responsive visuals mapped to frequency bands. See demo link or GIF.</p>
+            <details>
+              <summary style="color:var(--muted)">Challenges & Solutions</summary>
+              <p style="color:var(--muted)">Optimization of frame rendering and audio sync. Solved by buffering and delta-time frame control.</p>
+            </details>
+          </div>
+        </article>
+
+        <article class="project">
+          <div style="width:160px;height:110px;border-radius:8px;background:linear-gradient(180deg,rgba(255,182,193,0.06),rgba(58,0,31,0.06));display:flex;align-items:center;justify-content:center;font-weight:700">Project 2</div>
+          <div class="proj-meta">
+            <h3>Smart Health Tracker (Hackathon)</h3>
+            <p><strong>Objective:</strong> Wearable health monitor with alert system.</p>
+            <p><strong>Methodology:</strong> Arduino + sensors, Python backend, Android frontend.</p>
+            <p><strong>Outcome:</strong> Prototype with real-time alerts and cloud logging.</p>
+            <details>
+              <summary style="color:var(--muted)">Challenges & Solutions</summary>
+              <p style="color:var(--muted)">Battery management and calibration. Improved sampling rates and power-saving modes.</p>
+            </details>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <h2>Advanced Skill Development & Mastery</h2>
+      <div>
+        <h3>Programming & Algorithms</h3>
+        <p>Comfortable in C, C++, Java. Experience building performance-oriented programs and implementing core algorithms.</p>
+        <div class="code-snippet" aria-hidden>
+// Example C++ snippet (replace with your repo link)
+#include <bits/stdc++.h>
+using namespace std;
+int main(){
+  cout<<"Hello, portfolio!"<<endl;
+  return 0;
+}
+        </div>
+
+        <h3 style="margin-top:14px">Music Production</h3>
+        <p>DAW: FL Studio — created original tracks and mixed short pieces. (Add audio samples)</p>
+
+        <h3 style="margin-top:14px">Design Thinking & Creativity</h3>
+        <p>Used rapid prototyping to iterate on UX for interactive art projects.</p>
+      </div>
+    </section>
+
+    <section class="section" id="leadership">
+      <h2>Collaborative & Leadership Experiences</h2>
+      <p><strong>Hackathon Team Lead:</strong> Led a team of 4, coordinated tasks, used Git for version control, and ensured deadlines. Result: 2nd place.</p>
+      <p><strong>Event Organizer:</strong> Organized college music event with 10+ performers and handled logistics and promotion.</p>
+    </section>
+
+    <section class="section" id="ethics">
+      <h2>Global Awareness & Ethical Considerations</h2>
+      <p>Case study: AI bias in healthcare — worked to audit dataset representation and applied fairness-aware preprocessing. Reflection: Ethical engineering requires transparency and regular auditing.</p>
+    </section>
+
+    <section class="section" id="future">
+      <h2>Future Aspirations & Professional Development</h2>
+      <ul style="color:var(--muted)">
+        <li>Short-term: Internships in AI or Graphics, build public portfolio projects.</li>
+        <li>Long-term: Become a multidisciplinary creator combining music and interactive systems.</li>
+        <li>Continuous strategy: Weekly practice, monthly project sprints, yearly certifications.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="conclusion">
+      <h2>Conclusion & Self-Assessment</h2>
+      <p>Summary of achievements, lessons learned, and development areas such as time management and scaling projects for production.</p>
+      <h3>SWOT Analysis</h3>
+      <table>
+        <tr><th>Strengths</th><th>Weaknesses</th></tr>
+        <tr><td>Creativity, Technical skills</td><td>Time management</td></tr>
+        <tr><th>Opportunities</th><th>Threats</th></tr>
+        <tr><td>Interdisciplinary career paths</td><td>High competition</td></tr>
+      </table>
+    </section>
+
+    <section class="section" id="testimonials">
+      <h2>Testimonials</h2>
+      <blockquote style="color:var(--muted)">"Mohammad has demonstrated strong initiative and an ability to combine technical and creative thinking." — Dr. Shakti Mishra, HOD Computer Engineering, SOT PDPU</blockquote>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a class="link" href="mailto:23bcp005@sot.pdpu.ac.in">23bcp005@sot.pdpu.ac.in</a></p>
+      <p>LinkedIn: <a class="link" href="https://www.linkedin.com/in/mohammed-ahmad-503200360?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">https://www.linkedin.com/in/mohammed-ahmad-503200360</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">Made with ❤️ by Mohammad Ahmad — © 2025</div>
+  </footer>
+
+  <script>
+    // Small enhancement: smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        e.preventDefault();
+        const id = this.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+  </script>
+</body>
+</html>
